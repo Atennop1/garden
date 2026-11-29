@@ -21,9 +21,3 @@ Few core things about me:
 - I use i3wm, tmux, Debian GNU/Linux and Neovim, btw
 
 You can find more useless info [[verbose|here]].
-
-## Contacts
-
-- ![[inline_telegram.png|13]] **Telegram**: [**@atennop**](https://t.me/atennop)
-- ![[inline_gmail.png|13]] **Email**: [**atennop@gmail.com**](mailto:atennop@gmail.com)
-- ![[inline_github.png|13]] **GitHub**: [**Atennop1**](https://github.com/Atennop1)
